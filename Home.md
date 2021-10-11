@@ -6,22 +6,22 @@
   </p>
   <br />
   <p>
-    <a href="https://www.npmjs.com/package/@notenoughupdates/discord-akairo"><img src="https://img.shields.io/npm/v/d@notenoughupdates/discord-akairo.svg?maxAge=3600" alt="NPM version" /></a>
+    <a href="https://www.npmjs.com/package/@notenoughupdates/discord-akairo"><img src="https://img.shields.io/npm/v/@notenoughupdates/discord-akairo.svg?maxAge=3600" alt="NPM version" /></a>
     <a href="https://www.npmjs.com/package/@notenoughupdates/discord-akairo"><img src="https://img.shields.io/npm/dt/@notenoughupdates/discord-akairo.svg?maxAge=3600" alt="NPM downloads" /></a>
-    <!-- <a href="https://travis-ci.org/discord-akairo/discord-akairo"><img src="https://travis-ci.org/discord-akairo/discord-akairo.svg" alt="Build status" /></a> -->
+    <a href="https://github.com/NotEnoughUpdates/discord-akairo/actions"><img src="https://img.shields.io/github/checks-status/NotEnoughUpdates/discord-akairo/master" alt="Build status" /></a>
   </p>
   <p>
-    <a href="https://nodei.co/npm/@notenoughupdates/discord-akairo/"><img src="https://nodei.co/npm/@notenoughupdates/discord-akairo.png?downloads=true" alt="npm installnfo" /></a>
+    <a href="https://www.npmjs.com/package/@notenoughupdates/discord-akairo"><img src="https://nodeico.herokuapp.com/@notenoughupdates/discord-akairo.svg" alt="npm installnfo" /></a>
   </p>
 </div>
 
 ## Welcome!
 
-You are currently looking at the discord-akairo v8 tutorials.
+You are currently looking at the @notenoughupdates/discord-akairo v9 tutorials.
 
 ## Links
 
 - [Website](https://github.com/NotEnoughUpdates/discord-akairo/wiki)
 - [Repository](https://github.com/NotEnoughUpdates/discord-akairo)
+- [Discord](https://discord.gg/7FpsYp2c47)
 <!-- - [Changelog](https://github.com/discord-akairo/discord-akairo/releases) -->
-- [This Fork's Discord](https://discord.gg/7FpsYp2c47)
